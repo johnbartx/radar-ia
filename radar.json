@@ -1,4 +1,4 @@
-{"at":"2026-12-16T21:00:00Z","day":"mercredi 16 décembre","items":[
-{"title":"Claude Code : parle-lui à voix haute","verdict":"yes","url":"https://claude.com/changelog/voice-conversations-in-claude-code"},
-{"title":"Meshy : meshy-6 s'arrête le 28 janvier","verdict":"warn","url":"https://docs.meshy.ai/en/api/changelog#dec-2026"}
-],"week":[{"d":"10","n":0},{"d":"11","n":2},{"d":"12","n":0},{"d":"13","n":0},{"d":"14","n":2},{"d":"15","n":0},{"d":"16","n":1}]}
+{"at":"2026-12-17T21:00:00Z","day":"jeudi 17 décembre","items":[
+{"title":"ChatGPT et Codex : une seule limite","verdict":"yes","url":"https://openai.com/products/release-notes/"},
+{"title":"Claude : dicter dans n'importe quelle appli","verdict":"yes","url":"https://claude.com/changelog/dictate-with-quick-write"}
+],"week":[{"d":"11","n":2},{"d":"12","n":0},{"d":"13","n":0},{"d":"14","n":2},{"d":"15","n":0},{"d":"16","n":1},{"d":"17","n":2}]}
