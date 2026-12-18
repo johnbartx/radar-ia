@@ -1,4 +1,4 @@
-{"at":"2026-12-17T21:00:00Z","day":"jeudi 17 décembre","items":[
-{"title":"ChatGPT et Codex : une seule limite","verdict":"yes","url":"https://openai.com/products/release-notes/"},
-{"title":"Claude : dicter dans n'importe quelle appli","verdict":"yes","url":"https://claude.com/changelog/dictate-with-quick-write"}
-],"week":[{"d":"11","n":2},{"d":"12","n":0},{"d":"13","n":0},{"d":"14","n":2},{"d":"15","n":0},{"d":"16","n":1},{"d":"17","n":2}]}
+{"at":"2026-12-18T21:00:00Z","day":"vendredi 18 décembre","items":[
+{"title":"Suno Spin : remodeler une chanson","verdict":"yes","url":"https://suno.com/release-notes/spin"},
+{"title":"Claude Motion : Team et Enterprise","verdict":"no","url":"https://claude.com/changelog/claude-motion-is-now-generally-available"}
+],"week":[{"d":"12","n":0},{"d":"13","n":0},{"d":"14","n":2},{"d":"15","n":0},{"d":"16","n":1},{"d":"17","n":2},{"d":"18","n":1}]}
