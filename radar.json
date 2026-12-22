@@ -1,5 +1,1 @@
-{"at":"2026-12-21T21:00:00Z","day":"lundi 21 décembre","items":[
-{"title":"Claude 3D Builds : objets à imprimer","verdict":"yes","url":"https://claude.com/changelog/design-3d-parts-in-claude"},
-{"title":"Unreal 5.9 : Claude Code dans l'éditeur","verdict":"yes","url":"https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available"},
-{"title":"Atelier gratuit : visages dans Unreal","verdict":"yes","url":"https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop"}
-],"week":[{"d":"15","n":0},{"d":"16","n":1},{"d":"17","n":2},{"d":"18","n":1},{"d":"19","n":0},{"d":"20","n":0},{"d":"21","n":3}]}
+{"at":"2026-12-22T21:05:00Z","day":"mardi 22 décembre","items":[{"title":"Suno Studio 2.1 : vidéo et voix","verdict":"yes","url":"https://suno.com/release-notes/studio-2-1"},{"title":"Projets Claude qui se parlent (bêta)","verdict":"warn","url":"https://claude.com/changelog/projects-can-message-each-other"}],"week":[{"d":"16","n":1},{"d":"17","n":2},{"d":"18","n":1},{"d":"19","n":0},{"d":"20","n":0},{"d":"21","n":3},{"d":"22","n":2}]}
